@@ -4,6 +4,7 @@
 // @version      1.0
 // @description  Hides or collapses the link preview bubble in Google Docs
 // @author       DRSHRIMPSTEAKS and Google Gemini
+// @license      MIT 
 // @match        https://docs.google.com/*
 // @grant        GM_addStyle
 // @updateURL    https://raw.githubusercontent.com/leightonhund/Hide-Google-Docs-Link-Preview-Bubble/main/hide-docs-link-preview-bubble.user.js
