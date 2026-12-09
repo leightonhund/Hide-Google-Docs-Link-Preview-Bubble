@@ -7,8 +7,8 @@
 // @license      MIT
 // @match        https://docs.google.com/*
 // @grant        GM_addStyle
-// @updateURL    https://raw.githubusercontent.com/leightonhund/Hide-Google-Docs-Link-Preview-Bubble/main/hide-docs-link-preview-bubble.user.js
-// @downloadURL  https://raw.githubusercontent.com/leightonhund/Hide-Google-Docs-Link-Preview-Bubble/main/hide-docs-link-preview-bubble.user.js
+// @updateURL    https://raw.githubusercontent.com/leightonhund/Hide-Google-Docs-Link-Preview-Bubble/refs/heads/main/hide-docs-link-preview-bubble.user.js
+// @downloadURL  https://raw.githubusercontent.com/leightonhund/Hide-Google-Docs-Link-Preview-Bubble/refs/heads/main/hide-docs-link-preview-bubble.user.js
 // ==/UserScript==
 
 (function() {
