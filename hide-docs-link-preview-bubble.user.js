@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Hide Google Docs Link Preview Bubble
 // @namespace    https://github.com/leightonhund/Hide-Google-Docs-Link-Preview-Bubble
-// @version      1.0
+// @version      1.1
 // @description  Hides or collapses the link preview bubble in Google Docs
 // @author       DRSHRIMPSTEAKS and Google
 // @license      MIT
